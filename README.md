@@ -19,7 +19,7 @@
 <a href="https://www.instagram.com/k3rn3l.p2n1c/">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-<a href="https://www.youtube.com/@BattleFist-y8i">
+<a href="https://www.youtube.com/@kernel-panel">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
@@ -191,7 +191,7 @@ Every bug is a lesson. Every project is an experiment.
 <a href="https://www.instagram.com/k3rn3l.p2n1c/">
   <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
-<a href="https://www.youtube.com/@BattleFist-y8i">
+<a href="https://www.youtube.com/@kernel-panel">
   <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 <a href="mailto:deadcode6666@gmail.com">
