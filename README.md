@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,50:24104F,100:7B2FF7&text=DEADCODE&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=BUILD.%20BREAK.%20LEARN.%20REPEAT.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Deadcode Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090014,50:24104F,100:7B2FF7&text=DEADCODE&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=BUILD.%20BREAK.%20LEARN.%20REPEAT.&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Mark Richard Banner"/>
 
-# ⚡ DEADCODE
+# DEADCODE
 
 ### Full-Stack Developer • AI Automation • Cybersecurity
 
